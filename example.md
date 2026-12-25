@@ -88,7 +88,7 @@ Emoji: :tada: :rocket:
 
 ## References and mentions
 
-- Issue or PR in this repo: #1
+- Issue or PR in this repo: #3
 - Issue in another repo: octocat/Hello-World#1
 - Mention a user: @AthulASandeep
 - Mention a team (organizations only): @my-org/my-team
